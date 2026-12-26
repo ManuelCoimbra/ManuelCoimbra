@@ -1,0 +1,41 @@
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Manuel" width="100%"></picture>
+
+I build software and share it in the open: a code editor, a programming language, and a portfolio that works like a desktop.
+
+<table>
+<tr>
+<td width="110"><a href="https://manuelcoimbra.github.io/coiman-ide/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coiman-ide-dark.svg"><img src="assets/coiman-ide-light.svg" alt="Coiman IDE" width="96"></picture></a></td>
+<td><h3>Coiman IDE</h3>A fast, private code editor and IDE, written in Rust without Electron. Your code stays on your computer.<br><br><a href="https://manuelcoimbra.github.io/coiman-ide/">Website</a> · <a href="https://github.com/ManuelCoimbra/coiman-ide/releases/latest">Download</a> · <a href="https://github.com/ManuelCoimbra/coiman-ide">Source code</a></td>
+</tr>
+<tr>
+<td width="110"><a href="https://github.com/ManuelCoimbra/cm-language"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cm-language-dark.svg"><img src="assets/cm-language-light.svg" alt="CM Language" width="96"></picture></a></td>
+<td><h3>CM Language</h3>A general-purpose, compiled programming language: easy to write like Python, with native performance and static types.<br><br><a href="https://github.com/ManuelCoimbra/cm-language">Source code</a></td>
+</tr>
+<tr>
+<td width="110"><a href="https://manuelcoimbra.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workstation-2006-dark.svg"><img src="assets/workstation-2006-light.svg" alt="Workstation 2006" width="96"></picture></a></td>
+<td><h3>Workstation 2006</h3>An interactive portfolio that works like a desktop, in your browser.<br><br><a href="https://manuelcoimbra.github.io/">Open it</a> · <a href="https://github.com/ManuelCoimbra/ManuelCoimbra.github.io">Source code</a></td>
+</tr>
+</table>
+
+<details>
+<summary>Em português</summary>
+<br>
+
+Crio software e partilho-o abertamente: um editor de código, uma linguagem de programação e um portefólio que funciona como um ambiente de trabalho.
+
+<table>
+<tr>
+<td width="110"><a href="https://manuelcoimbra.github.io/coiman-ide/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coiman-ide-dark.svg"><img src="assets/coiman-ide-light.svg" alt="Coiman IDE" width="96"></picture></a></td>
+<td><h3>Coiman IDE</h3>Um editor de código e IDE rápido e privado, escrito em Rust e sem Electron. O seu código fica no seu computador.<br><br><a href="https://manuelcoimbra.github.io/coiman-ide/">Site</a> · <a href="https://github.com/ManuelCoimbra/coiman-ide/releases/latest">Transferir</a> · <a href="https://github.com/ManuelCoimbra/coiman-ide">Código-fonte</a></td>
+</tr>
+<tr>
+<td width="110"><a href="https://github.com/ManuelCoimbra/cm-language"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cm-language-dark.svg"><img src="assets/cm-language-light.svg" alt="CM Language" width="96"></picture></a></td>
+<td><h3>CM Language</h3>Uma linguagem de programação compilada, de uso geral: fácil de escrever como Python, com desempenho nativo e tipos estáticos.<br><br><a href="https://github.com/ManuelCoimbra/cm-language">Código-fonte</a></td>
+</tr>
+<tr>
+<td width="110"><a href="https://manuelcoimbra.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workstation-2006-dark.svg"><img src="assets/workstation-2006-light.svg" alt="Workstation 2006" width="96"></picture></a></td>
+<td><h3>Workstation 2006</h3>Um portefólio interativo que funciona como um ambiente de trabalho, no navegador.<br><br><a href="https://manuelcoimbra.github.io/">Abrir</a> · <a href="https://github.com/ManuelCoimbra/ManuelCoimbra.github.io">Código-fonte</a></td>
+</tr>
+</table>
+
+</details>

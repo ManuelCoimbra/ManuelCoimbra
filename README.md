@@ -1,8 +1,11 @@
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Manuel" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Manuel, with a black cat playing a drum" width="100%"></picture>
 
 I build software and share it in the open: a code editor, a programming language, and a portfolio that works like a desktop.
 
 <table>
+<tr>
+<td colspan="2"><a href="https://manuelcoimbra.github.io/coiman-ide/"><img src="assets/coiman-ide-screenshot.webp" alt="Coiman IDE with a Rust file open" width="100%"></a></td>
+</tr>
 <tr>
 <td width="110"><a href="https://manuelcoimbra.github.io/coiman-ide/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/coiman-ide-dark.svg"><img src="assets/coiman-ide-light.svg" alt="Coiman IDE" width="96"></picture></a></td>
 <td><h3>Coiman IDE</h3>A fast, private code editor and IDE, written in Rust without Electron. Your code stays on your computer.<br><br><a href="https://manuelcoimbra.github.io/coiman-ide/">Website</a> · <a href="https://github.com/ManuelCoimbra/coiman-ide/releases/latest">Download</a> · <a href="https://github.com/ManuelCoimbra/coiman-ide">Source code</a></td>

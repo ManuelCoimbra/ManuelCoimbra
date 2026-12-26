@@ -1,6 +1,8 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Manuel, with a black cat playing a drum" width="100%"></picture>
 
-I build software and share it in the open: a code editor, a programming language, and a portfolio that works like a desktop.
+I'm working on three things at once: a code editor, a programming language, and a portfolio that works like a desktop. Lately, what I enjoy most is building a font, with a detailed, interactive map to go with it.
+
+Why the drumming cat? I like black cats, and I love hearing every beat.
 
 <table>
 <tr>
@@ -24,7 +26,9 @@ I build software and share it in the open: a code editor, a programming language
 <summary>Em português</summary>
 <br>
 
-Crio software e partilho-o abertamente: um editor de código, uma linguagem de programação e um portefólio que funciona como um ambiente de trabalho.
+Estou a trabalhar em três coisas ao mesmo tempo: um editor de código, uma linguagem de programação e um portefólio que funciona como um ambiente de trabalho. Ultimamente, o que mais gosto de fazer é criar uma fonte, acompanhada de um mapa interativo e detalhado.
+
+Porquê o gato a tocar tambor? Gosto de gatos pretos e adoro ouvir cada batida.
 
 <table>
 <tr>

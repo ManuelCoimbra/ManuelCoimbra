@@ -1,6 +1,6 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Manuel, with a black cat playing a drum" width="100%"></picture>
 
-I'm working on three things at once: a code editor, a programming language, and a portfolio that works like a desktop. Lately, what I enjoy most is building a font, with a detailed, interactive map to go with it.
+I'm working on all four projects below at once. The one I'm enjoying most is [Flags Revamp](https://manuelcoimbra.github.io/flags-revamp/): building the font, and the detailed, [interactive map](https://manuelcoimbra.github.io/flags-revamp/dist/map.html) that goes with it.
 
 Why the drumming cat? I like black cats, and I love hearing every beat.
 
@@ -20,13 +20,17 @@ Why the drumming cat? I like black cats, and I love hearing every beat.
 <td width="110"><a href="https://manuelcoimbra.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workstation-2006-dark.svg"><img src="assets/workstation-2006-light.svg" alt="Workstation 2006" width="96"></picture></a></td>
 <td><h3>Workstation 2006</h3>An interactive portfolio that works like a desktop, in your browser.<br><br><a href="https://manuelcoimbra.github.io/">Open it</a> · <a href="https://github.com/ManuelCoimbra/ManuelCoimbra.github.io">Source code</a></td>
 </tr>
+<tr>
+<td width="110"><a href="https://manuelcoimbra.github.io/flags-revamp/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flags-revamp-dark.svg"><img src="assets/flags-revamp-light.svg" alt="Flags Revamp" width="96"></picture></a></td>
+<td><h3>Flags Revamp</h3>A font with the flag of every country and of every municipality in Portugal, every emoji, and text in more than 25 scripts. Still in testing.<br><br><a href="https://manuelcoimbra.github.io/flags-revamp/">Website</a> · <a href="https://manuelcoimbra.github.io/flags-revamp/dist/map.html">Map</a> · <a href="https://github.com/ManuelCoimbra/flags-revamp">Source code</a></td>
+</tr>
 </table>
 
 <details>
 <summary>Em português</summary>
 <br>
 
-Estou a trabalhar em três coisas ao mesmo tempo: um editor de código, uma linguagem de programação e um portefólio que funciona como um ambiente de trabalho. Ultimamente, o que mais gosto de fazer é criar uma fonte, acompanhada de um mapa interativo e detalhado.
+Estou a trabalhar nos quatro projetos abaixo ao mesmo tempo. O que mais gosto de fazer é o [Flags Revamp](https://manuelcoimbra.github.io/flags-revamp/): criar a fonte e o [mapa interativo](https://manuelcoimbra.github.io/flags-revamp/dist/map.html) e detalhado que a acompanha.
 
 Porquê o gato a tocar tambor? Gosto de gatos pretos e adoro ouvir cada batida.
 
@@ -42,6 +46,10 @@ Porquê o gato a tocar tambor? Gosto de gatos pretos e adoro ouvir cada batida.
 <tr>
 <td width="110"><a href="https://manuelcoimbra.github.io/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/workstation-2006-dark.svg"><img src="assets/workstation-2006-light.svg" alt="Workstation 2006" width="96"></picture></a></td>
 <td><h3>Workstation 2006</h3>Um portefólio interativo que funciona como um ambiente de trabalho, no navegador.<br><br><a href="https://manuelcoimbra.github.io/">Abrir</a> · <a href="https://github.com/ManuelCoimbra/ManuelCoimbra.github.io">Código-fonte</a></td>
+</tr>
+<tr>
+<td width="110"><a href="https://manuelcoimbra.github.io/flags-revamp/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flags-revamp-dark.svg"><img src="assets/flags-revamp-light.svg" alt="Flags Revamp" width="96"></picture></a></td>
+<td><h3>Flags Revamp</h3>Uma fonte com a bandeira de todos os países e de todos os municípios de Portugal, todos os emojis e texto em mais de 25 escritas. Ainda em testes.<br><br><a href="https://manuelcoimbra.github.io/flags-revamp/">Site</a> · <a href="https://manuelcoimbra.github.io/flags-revamp/dist/map.html">Mapa</a> · <a href="https://github.com/ManuelCoimbra/flags-revamp">Código-fonte</a></td>
 </tr>
 </table>
 

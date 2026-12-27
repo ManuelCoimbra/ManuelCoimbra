@@ -2,6 +2,8 @@
 
 I'm working on all four projects below at once. The one I'm enjoying most is [Flags Revamp](https://manuelcoimbra.github.io/flags-revamp/): building the font, and the detailed, [interactive map](https://manuelcoimbra.github.io/flags-revamp/dist/map.html) that goes with it.
 
+I study Computer Engineering in Setúbal, Portugal, and I'm looking for a summer 2027 internship in software development. You can reach me on [LinkedIn](https://www.linkedin.com/in/manuel-pereira-083318131).
+
 Why the drumming cat? I like black cats, and I love hearing every beat.
 
 <table>
@@ -22,7 +24,7 @@ Why the drumming cat? I like black cats, and I love hearing every beat.
 </tr>
 <tr>
 <td width="110"><a href="https://manuelcoimbra.github.io/flags-revamp/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flags-revamp-dark.svg"><img src="assets/flags-revamp-light.svg" alt="Flags Revamp" width="96"></picture></a></td>
-<td><h3>Flags Revamp</h3>A font with the flag of every country and of every municipality in Portugal, every emoji, and text in more than 25 scripts. Still in testing.<br><br><a href="https://manuelcoimbra.github.io/flags-revamp/">Website</a> · <a href="https://manuelcoimbra.github.io/flags-revamp/dist/map.html">Map</a> · <a href="https://github.com/ManuelCoimbra/flags-revamp">Source code</a></td>
+<td><h3>Flags Revamp</h3>A font with the flag of every country and of every municipality in Portugal, the first 946 parishes, every emoji, and text in more than 25 scripts. Still in testing.<br><br><a href="https://manuelcoimbra.github.io/flags-revamp/">Website</a> · <a href="https://manuelcoimbra.github.io/flags-revamp/dist/map.html">Map</a> · <a href="https://github.com/ManuelCoimbra/flags-revamp">Source code</a></td>
 </tr>
 </table>
 
@@ -30,7 +32,9 @@ Why the drumming cat? I like black cats, and I love hearing every beat.
 <summary>Em português</summary>
 <br>
 
-Estou a trabalhar nos quatro projetos abaixo ao mesmo tempo. O que mais gosto de fazer é o [Flags Revamp](https://manuelcoimbra.github.io/flags-revamp/): criar a fonte e o [mapa interativo](https://manuelcoimbra.github.io/flags-revamp/dist/map.html) e detalhado que a acompanha.
+Estou a trabalhar nos quatro projetos abaixo ao mesmo tempo. O que mais gosto de fazer é o [Flags Revamp](https://manuelcoimbra.github.io/flags-revamp/dist/pt.html): criar a fonte e o [mapa interativo](https://manuelcoimbra.github.io/flags-revamp/dist/map-pt.html) e detalhado que a acompanha.
+
+Estudo Engenharia Informática em Setúbal e procuro um estágio de verão em 2027, em desenvolvimento de software. Pode contactar-me pelo [LinkedIn](https://www.linkedin.com/in/manuel-pereira-083318131).
 
 Porquê o gato a tocar tambor? Gosto de gatos pretos e adoro ouvir cada batida.
 
@@ -48,8 +52,8 @@ Porquê o gato a tocar tambor? Gosto de gatos pretos e adoro ouvir cada batida.
 <td><h3>Workstation 2006</h3>Um portefólio interativo que funciona como um ambiente de trabalho, no navegador.<br><br><a href="https://manuelcoimbra.github.io/">Abrir</a> · <a href="https://github.com/ManuelCoimbra/ManuelCoimbra.github.io">Código-fonte</a></td>
 </tr>
 <tr>
-<td width="110"><a href="https://manuelcoimbra.github.io/flags-revamp/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flags-revamp-dark.svg"><img src="assets/flags-revamp-light.svg" alt="Flags Revamp" width="96"></picture></a></td>
-<td><h3>Flags Revamp</h3>Uma fonte com a bandeira de todos os países e de todos os municípios de Portugal, todos os emojis e texto em mais de 25 escritas. Ainda em testes.<br><br><a href="https://manuelcoimbra.github.io/flags-revamp/">Site</a> · <a href="https://manuelcoimbra.github.io/flags-revamp/dist/map.html">Mapa</a> · <a href="https://github.com/ManuelCoimbra/flags-revamp">Código-fonte</a></td>
+<td width="110"><a href="https://manuelcoimbra.github.io/flags-revamp/dist/pt.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/flags-revamp-dark.svg"><img src="assets/flags-revamp-light.svg" alt="Flags Revamp" width="96"></picture></a></td>
+<td><h3>Flags Revamp</h3>Uma fonte com a bandeira de todos os países e de todos os municípios de Portugal, das primeiras 946 freguesias, todos os emojis e texto em mais de 25 escritas. Ainda em testes.<br><br><a href="https://manuelcoimbra.github.io/flags-revamp/dist/pt.html">Site</a> · <a href="https://manuelcoimbra.github.io/flags-revamp/dist/map-pt.html">Mapa</a> · <a href="https://github.com/ManuelCoimbra/flags-revamp">Código-fonte</a></td>
 </tr>
 </table>
 

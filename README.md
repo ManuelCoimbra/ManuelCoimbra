@@ -6,6 +6,35 @@ I study Computer Engineering in Setúbal, Portugal, and I'm looking for a summer
 
 Why the drumming cat? I like black cats, and I love hearing every beat.
 
+<p><b>Languages</b><br>
+<img src="assets/badges/rust.svg" alt="Rust">
+<img src="assets/badges/python.svg" alt="Python">
+<img src="assets/badges/java.svg" alt="Java">
+<img src="assets/badges/csharp.svg" alt="C#">
+<img src="assets/badges/c.svg" alt="C">
+<img src="assets/badges/javascript.svg" alt="JavaScript">
+<img src="assets/badges/html.svg" alt="HTML">
+<img src="assets/badges/css.svg" alt="CSS"></p>
+<p><b>Libraries and frameworks</b><br>
+<img src="assets/badges/egui.svg" alt="egui">
+<img src="assets/badges/wgpu.svg" alt="wgpu">
+<img src="assets/badges/wasmtime.svg" alt="Wasmtime">
+<img src="assets/badges/tree-sitter.svg" alt="tree-sitter">
+<img src="assets/badges/fonttools.svg" alt="fontTools">
+<img src="assets/badges/harfbuzz.svg" alt="HarfBuzz">
+<img src="assets/badges/skia.svg" alt="Skia">
+<img src="assets/badges/shapely.svg" alt="Shapely"></p>
+<p><b>Platforms and tools</b><br>
+<img src="assets/badges/git.svg" alt="Git">
+<img src="assets/badges/github.svg" alt="GitHub">
+<img src="assets/badges/github-actions.svg" alt="GitHub Actions">
+<img src="assets/badges/webassembly.svg" alt="WebAssembly">
+<img src="assets/badges/android.svg" alt="Android">
+<img src="assets/badges/mysql.svg" alt="MySQL">
+<img src="assets/badges/excel-vba.svg" alt="Excel VBA">
+<img src="assets/badges/access.svg" alt="Access">
+<img src="assets/badges/claude-code.svg" alt="Claude Code"></p>
+
 <table>
 <tr>
 <td colspan="2"><a href="https://manuelcoimbra.github.io/coiman-ide/"><img src="assets/coiman-ide-screenshot.webp" alt="Coiman IDE with a Rust file open" width="100%"></a></td>
@@ -37,6 +66,35 @@ Estou a trabalhar nos quatro projetos abaixo ao mesmo tempo. O que mais gosto de
 Estudo Engenharia Informática em Setúbal e procuro um estágio de verão em 2027, em desenvolvimento de software. Pode contactar-me pelo [LinkedIn](https://www.linkedin.com/in/manuel-pereira-083318131).
 
 Porquê o gato a tocar tambor? Gosto de gatos pretos e adoro ouvir cada batida.
+
+<p><b>Linguagens</b><br>
+<img src="assets/badges/rust.svg" alt="Rust">
+<img src="assets/badges/python.svg" alt="Python">
+<img src="assets/badges/java.svg" alt="Java">
+<img src="assets/badges/csharp.svg" alt="C#">
+<img src="assets/badges/c.svg" alt="C">
+<img src="assets/badges/javascript.svg" alt="JavaScript">
+<img src="assets/badges/html.svg" alt="HTML">
+<img src="assets/badges/css.svg" alt="CSS"></p>
+<p><b>Bibliotecas e frameworks</b><br>
+<img src="assets/badges/egui.svg" alt="egui">
+<img src="assets/badges/wgpu.svg" alt="wgpu">
+<img src="assets/badges/wasmtime.svg" alt="Wasmtime">
+<img src="assets/badges/tree-sitter.svg" alt="tree-sitter">
+<img src="assets/badges/fonttools.svg" alt="fontTools">
+<img src="assets/badges/harfbuzz.svg" alt="HarfBuzz">
+<img src="assets/badges/skia.svg" alt="Skia">
+<img src="assets/badges/shapely.svg" alt="Shapely"></p>
+<p><b>Plataformas e ferramentas</b><br>
+<img src="assets/badges/git.svg" alt="Git">
+<img src="assets/badges/github.svg" alt="GitHub">
+<img src="assets/badges/github-actions.svg" alt="GitHub Actions">
+<img src="assets/badges/webassembly.svg" alt="WebAssembly">
+<img src="assets/badges/android.svg" alt="Android">
+<img src="assets/badges/mysql.svg" alt="MySQL">
+<img src="assets/badges/excel-vba.svg" alt="Excel VBA">
+<img src="assets/badges/access.svg" alt="Access">
+<img src="assets/badges/claude-code.svg" alt="Claude Code"></p>
 
 <table>
 <tr>
